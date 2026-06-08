@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: lnpms-backend
+    env: node
+    plan: starter
+    region: oregon
+    branch: main
+    buildCommand: cd frontend && npm install && npm run build
+    startCommand: cd backend && npm install && npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        generator: secret
+      - key: BCRYPT_ROUNDS
+        value: "12"
+      - key: RATE_LIMIT_WINDOW
+        value: "15"
+      - key: RATE_LIMIT_MAX_REQUESTS
+        value: "100"
+      - key: FRONTEND_URL
+        value: https://lnpms.vercel.app

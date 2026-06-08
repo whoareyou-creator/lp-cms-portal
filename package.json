@@ -1,0 +1,22 @@
+{
+  "scripts": {
+    "migrate": "node backend/migrate-to-postgres.js"
+  },
+  "dependencies": {
+    "@simplewebauthn/browser": "^13.3.0",
+    "@simplewebauthn/server": "^13.3.0",
+    "axios": "^1.13.4",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.3.1",
+    "express-session": "^1.19.0",
+    "helmet": "^8.1.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.21.0",
+    "speakeasy": "^2.0.0",
+    "sql.js": "^1.14.1",
+    "sqlite3": "^6.0.1"
+  }
+}
