@@ -78,6 +78,10 @@ dist
 .cache/
 public
 
+# Allow frontend public assets used by Create React App
+!frontend/public/
+!frontend/public/*
+
 # Storybook build outputs
 .out
 .storybook-out
